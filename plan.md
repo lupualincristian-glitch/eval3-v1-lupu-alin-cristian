@@ -1,2 +1,1 @@
 # Plan proiect
-GRESEALA
